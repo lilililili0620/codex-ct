@@ -1,0 +1,1 @@
+<template><section id="space" class="space"><div class="space-image" role="img" aria-label="温暖安静的餐厅用餐空间"></div><div class="space-copy"><p class="eyebrow">A PLACE TO GATHER</p><h2>在城市里，<br />留一张慢下来的桌子。</h2><p>原木、旧砖与一盏盏低垂的灯，让每一次相聚都自在而专注。无论是日常一餐，还是值得庆祝的时刻。</p><a class="button button-dark" href="#reserve">看看餐厅空间 <span>↗</span></a></div></section></template>

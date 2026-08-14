@@ -1,0 +1,1 @@
+<template><section id="reserve" class="reserve"><p class="eyebrow">MAKE A RESERVATION</p><h2>今晚，来吃顿好饭吧。</h2><a class="button button-light" href="tel:021-62881234">立即订座 <span>↗</span></a><p class="reserve-note">或致电 021 — 6288 1234 · 上海市静安区愚园路 88 号</p></section></template>

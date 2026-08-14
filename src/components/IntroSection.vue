@@ -1,0 +1,1 @@
+<template><section id="story" class="intro"><p class="eyebrow">OUR PHILOSOPHY</p><div class="intro-grid"><h2>好吃的秘密，<br />藏在时间里。</h2><div><p>山野食堂是一间扎根于城市的当代中餐馆。我们走进产地，遵循节气，把自然的鲜活带回每一张餐桌。</p><a class="text-link" href="#space">认识山野 <span>→</span></a></div></div></section></template>

@@ -1,0 +1,1 @@
+<template><footer><a class="brand" href="#top"><span>山野</span><small>SHAN YE</small></a><p>© 2026 SHAN YE DINING</p><div><a href="#top">小红书</a><a href="#top">微信</a><a href="#top">Instagram</a></div></footer></template>
